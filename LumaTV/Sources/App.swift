@@ -217,21 +217,6 @@ class Screen: UIViewController {
 @main class App: UIResponder, UIApplicationDelegate, UIGestureRecognizerDelegate {
   var window: UIWindow?
   static var current: App { UIApplication.shared.delegate as! App }
-  func application(
-    _ application: UIApplication,
-    didFinishLaunchingWithOptions opts: [UIApplication.LaunchOptionsKey: Any]? = nil
-  ) -> Bool {
-    window = UIWindow(frame: UIScreen.main.bounds)
-    Appearance.apply(window)
-    window?.tintColor = mint
-    if let data = Vault.read(), let account = try? JSONDecoder().decode(Music.self, from: data) {
-      start(account)
-    } else {
-      window?.rootViewController = Account()
-    }
-    window?.makeKeyAndVisible()
-    return true
-  }
   func start(_ account: Music) {
     let p = Player.main
     p.stop()

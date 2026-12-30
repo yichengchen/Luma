@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		472B420199E7F6C3DC779CBD /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B5827340476D019D9DA087 /* App.swift */; };
+		5CE7E0A12F4B4C1D9A0E7B01 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CE7E0A12F4B4C1D9A0E7B02 /* SceneDelegate.swift */; };
 		5EA593CEBF0A20AD81135D0A /* Listening.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ADC16E66D22DB45667A9D9B /* Listening.swift */; };
 		62B0AF1424F67AC2C8550EB2 /* LyricCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88F9723419B81E73765404F8 /* LyricCanvas.swift */; };
 		748C7E100E53DA9B7DB980DB /* MelismaKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6A800F4B1FFD2DF4C4080B94 /* MelismaKit */; };
@@ -29,9 +30,10 @@
 		73211288018388A403377AC6 /* MelismaKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MelismaKit; path = Vendor/MelismaKit; sourceTree = SOURCE_ROOT; };
 		874AD5BD877A3C02562DB912 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
 		88F9723419B81E73765404F8 /* LyricCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricCanvas.swift; sourceTree = "<group>"; };
-		90C5FE34BF6991ECC7ACC34A /* LumaTV.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LumaTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		90C5FE34BF6991ECC7ACC34A /* LumaTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LumaTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		962D9DCD0CE61DFE96844DB3 /* Music.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Music.swift; sourceTree = "<group>"; };
 		98B5827340476D019D9DA087 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		5CE7E0A12F4B4C1D9A0E7B02 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		BA39CDDF776AEAA2BE35863D /* RecommendationFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationFeed.swift; sourceTree = "<group>"; };
 		DB240217EDF1C37127289E95 /* Browser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Browser.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -72,6 +74,7 @@
 			isa = PBXGroup;
 			children = (
 				98B5827340476D019D9DA087 /* App.swift */,
+				5CE7E0A12F4B4C1D9A0E7B02 /* SceneDelegate.swift */,
 				DB240217EDF1C37127289E95 /* Browser.swift */,
 				71D57F6D23C077E8B1E8641E /* Design.swift */,
 				3ADC16E66D22DB45667A9D9B /* Listening.swift */,
@@ -159,6 +162,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				472B420199E7F6C3DC779CBD /* App.swift in Sources */,
+				5CE7E0A12F4B4C1D9A0E7B01 /* SceneDelegate.swift in Sources */,
 				83456D4F70C8DBD587AAD146 /* Browser.swift in Sources */,
 				EF4BA3AA1B569D1239989C2E /* Design.swift in Sources */,
 				5EA593CEBF0A20AD81135D0A /* Listening.swift in Sources */,
@@ -180,6 +184,7 @@
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MEWHFZ92DY;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -320,6 +325,7 @@
 				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MEWHFZ92DY;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
