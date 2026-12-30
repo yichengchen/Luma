@@ -1,0 +1,4 @@
+services:
+  music-assistant-server:
+    volumes:
+      - ./LumaBridge/luma_bridge:/app/venv/lib/python3.14/site-packages/music_assistant/providers/luma_bridge:ro

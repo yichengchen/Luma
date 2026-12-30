@@ -1,0 +1,7 @@
+{
+  "type":"plugin", "domain":"luma_bridge", "name":"Luma Bridge",
+  "description":"Authenticated, on-demand QQ Music playback for LumaTV.",
+  "stage":"experimental", "codeowners":[], "requirements":[],
+  "documentation":"", "multi_instance":false, "builtin":false,
+  "allow_disable":true, "icon":"music"
+}

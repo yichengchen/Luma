@@ -1,0 +1,42 @@
+name: LumaTV
+options:
+  deploymentTarget:
+    tvOS: "17.0"
+packages:
+  MelismaKit:
+    path: Vendor/MelismaKit
+targets:
+  LumaTV:
+    type: application
+    platform: tvOS
+    sources: [Sources]
+    dependencies:
+      - package: MelismaKit
+        product: MelismaKit
+      - package: MelismaKit
+        product: MelismaModel
+      - package: MelismaKit
+        product: MelismaFormats
+      - package: MelismaKit
+        product: MelismaBackground
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: home.luma.tvplayer
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: 3
+        MARKETING_VERSION: 0.3.1
+        CURRENT_PROJECT_VERSION: 1
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Luma
+        NSLocalNetworkUsageDescription: 连接家中的 Music Assistant 获取音乐和播放音频。
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+          NSExceptionDomains:
+            127.0.0.1:
+              NSExceptionAllowsInsecureHTTPLoads: true
+        UIBackgroundModes: [audio]
+        UILaunchScreen: {}

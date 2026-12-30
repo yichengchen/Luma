@@ -1,0 +1,387 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		472B420199E7F6C3DC779CBD /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B5827340476D019D9DA087 /* App.swift */; };
+		5EA593CEBF0A20AD81135D0A /* Listening.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ADC16E66D22DB45667A9D9B /* Listening.swift */; };
+		62B0AF1424F67AC2C8550EB2 /* LyricCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88F9723419B81E73765404F8 /* LyricCanvas.swift */; };
+		748C7E100E53DA9B7DB980DB /* MelismaKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6A800F4B1FFD2DF4C4080B94 /* MelismaKit */; };
+		74CEF87E8DBC6749D7E33039 /* MelismaBackground in Frameworks */ = {isa = PBXBuildFile; productRef = 400F27AC6B4A799BA1B1ADE9 /* MelismaBackground */; };
+		82BD612F43978B7E7BCE15C7 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 874AD5BD877A3C02562DB912 /* Player.swift */; };
+		83456D4F70C8DBD587AAD146 /* Browser.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB240217EDF1C37127289E95 /* Browser.swift */; };
+		9C8E8BF500B21A8D89C24876 /* MelismaModel in Frameworks */ = {isa = PBXBuildFile; productRef = 374DABA6D53A2E33545B195A /* MelismaModel */; };
+		B0785697C4F76969EE4E173F /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46E4A7CF21851F6B38E07E4D /* Media.swift */; };
+		BD75D0633165BDC82D1C4514 /* RecommendationFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA39CDDF776AEAA2BE35863D /* RecommendationFeed.swift */; };
+		E5FDC403DA408065154E7D3B /* Music.swift in Sources */ = {isa = PBXBuildFile; fileRef = 962D9DCD0CE61DFE96844DB3 /* Music.swift */; };
+		EF4BA3AA1B569D1239989C2E /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71D57F6D23C077E8B1E8641E /* Design.swift */; };
+		F9200CF8D93BA4C3F136546C /* MelismaFormats in Frameworks */ = {isa = PBXBuildFile; productRef = 85F8AA8BDEB1C5205753B2FE /* MelismaFormats */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3ADC16E66D22DB45667A9D9B /* Listening.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Listening.swift; sourceTree = "<group>"; };
+		46E4A7CF21851F6B38E07E4D /* Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
+		71D57F6D23C077E8B1E8641E /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		73211288018388A403377AC6 /* MelismaKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MelismaKit; path = Vendor/MelismaKit; sourceTree = SOURCE_ROOT; };
+		874AD5BD877A3C02562DB912 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		88F9723419B81E73765404F8 /* LyricCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricCanvas.swift; sourceTree = "<group>"; };
+		90C5FE34BF6991ECC7ACC34A /* LumaTV.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LumaTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		962D9DCD0CE61DFE96844DB3 /* Music.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Music.swift; sourceTree = "<group>"; };
+		98B5827340476D019D9DA087 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		BA39CDDF776AEAA2BE35863D /* RecommendationFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationFeed.swift; sourceTree = "<group>"; };
+		DB240217EDF1C37127289E95 /* Browser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Browser.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81EFE9412A119C2EF1251994 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				748C7E100E53DA9B7DB980DB /* MelismaKit in Frameworks */,
+				9C8E8BF500B21A8D89C24876 /* MelismaModel in Frameworks */,
+				F9200CF8D93BA4C3F136546C /* MelismaFormats in Frameworks */,
+				74CEF87E8DBC6749D7E33039 /* MelismaBackground in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		32173A3D6F02432F741D577E /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				73211288018388A403377AC6 /* MelismaKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		3D8696A87C7CA325681D894C = {
+			isa = PBXGroup;
+			children = (
+				32173A3D6F02432F741D577E /* Packages */,
+				9AD2D31367FFAA414EC7408D /* Sources */,
+				B4A6A7E8BE930BF751CE45FF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9AD2D31367FFAA414EC7408D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				98B5827340476D019D9DA087 /* App.swift */,
+				DB240217EDF1C37127289E95 /* Browser.swift */,
+				71D57F6D23C077E8B1E8641E /* Design.swift */,
+				3ADC16E66D22DB45667A9D9B /* Listening.swift */,
+				88F9723419B81E73765404F8 /* LyricCanvas.swift */,
+				46E4A7CF21851F6B38E07E4D /* Media.swift */,
+				962D9DCD0CE61DFE96844DB3 /* Music.swift */,
+				874AD5BD877A3C02562DB912 /* Player.swift */,
+				BA39CDDF776AEAA2BE35863D /* RecommendationFeed.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		B4A6A7E8BE930BF751CE45FF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				90C5FE34BF6991ECC7ACC34A /* LumaTV.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C49947C59C6851B22EDEFA22 /* LumaTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA8683EB5E2C8D753B3429F2 /* Build configuration list for PBXNativeTarget "LumaTV" */;
+			buildPhases = (
+				772B258E4A650403F5D611C6 /* Sources */,
+				81EFE9412A119C2EF1251994 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LumaTV;
+			packageProductDependencies = (
+				6A800F4B1FFD2DF4C4080B94 /* MelismaKit */,
+				374DABA6D53A2E33545B195A /* MelismaModel */,
+				85F8AA8BDEB1C5205753B2FE /* MelismaFormats */,
+				400F27AC6B4A799BA1B1ADE9 /* MelismaBackground */,
+			);
+			productName = LumaTV;
+			productReference = 90C5FE34BF6991ECC7ACC34A /* LumaTV.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8E759472EAF352D2952FAE1F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C49947C59C6851B22EDEFA22 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1D906D4DE51C59C0AC760F24 /* Build configuration list for PBXProject "LumaTV" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3D8696A87C7CA325681D894C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F26FFC5A0168FBA7DEAB1830 /* XCLocalSwiftPackageReference "Vendor/MelismaKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B4A6A7E8BE930BF751CE45FF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C49947C59C6851B22EDEFA22 /* LumaTV */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		772B258E4A650403F5D611C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				472B420199E7F6C3DC779CBD /* App.swift in Sources */,
+				83456D4F70C8DBD587AAD146 /* Browser.swift in Sources */,
+				EF4BA3AA1B569D1239989C2E /* Design.swift in Sources */,
+				5EA593CEBF0A20AD81135D0A /* Listening.swift in Sources */,
+				62B0AF1424F67AC2C8550EB2 /* LyricCanvas.swift in Sources */,
+				B0785697C4F76969EE4E173F /* Media.swift in Sources */,
+				E5FDC403DA408065154E7D3B /* Music.swift in Sources */,
+				82BD612F43978B7E7BCE15C7 /* Player.swift in Sources */,
+				BD75D0633165BDC82D1C4514 /* RecommendationFeed.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		013A11864CB767E4D582553C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.1;
+				PRODUCT_BUNDLE_IDENTIFIER = home.luma.tvplayer;
+				SDKROOT = appletvos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Debug;
+		};
+		697029A095E10791717F7D41 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+		DBBECD4F9EC3BE95FF254167 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TVOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		E2B0233D17656341AFAB0D0A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "App Icon & Top Shelf Image";
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.3.1;
+				PRODUCT_BUNDLE_IDENTIFIER = home.luma.tvplayer;
+				SDKROOT = appletvos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 3;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D906D4DE51C59C0AC760F24 /* Build configuration list for PBXProject "LumaTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DBBECD4F9EC3BE95FF254167 /* Debug */,
+				697029A095E10791717F7D41 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA8683EB5E2C8D753B3429F2 /* Build configuration list for PBXNativeTarget "LumaTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				013A11864CB767E4D582553C /* Debug */,
+				E2B0233D17656341AFAB0D0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		F26FFC5A0168FBA7DEAB1830 /* XCLocalSwiftPackageReference "Vendor/MelismaKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/MelismaKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		374DABA6D53A2E33545B195A /* MelismaModel */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MelismaModel;
+		};
+		400F27AC6B4A799BA1B1ADE9 /* MelismaBackground */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MelismaBackground;
+		};
+		6A800F4B1FFD2DF4C4080B94 /* MelismaKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MelismaKit;
+		};
+		85F8AA8BDEB1C5205753B2FE /* MelismaFormats */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MelismaFormats;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8E759472EAF352D2952FAE1F /* Project object */;
+}
