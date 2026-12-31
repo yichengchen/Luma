@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		CC076EDCE4AB4989A602A31D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E87AC875A90F4238B4AF2271 /* Assets.xcassets */; };
 		472B420199E7F6C3DC779CBD /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98B5827340476D019D9DA087 /* App.swift */; };
 		5CE7E0A12F4B4C1D9A0E7B01 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CE7E0A12F4B4C1D9A0E7B02 /* SceneDelegate.swift */; };
 		5EA593CEBF0A20AD81135D0A /* Listening.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ADC16E66D22DB45667A9D9B /* Listening.swift */; };
@@ -24,6 +25,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		E87AC875A90F4238B4AF2271 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3ADC16E66D22DB45667A9D9B /* Listening.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Listening.swift; sourceTree = "<group>"; };
 		46E4A7CF21851F6B38E07E4D /* Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
 		71D57F6D23C077E8B1E8641E /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
@@ -74,6 +76,7 @@
 			isa = PBXGroup;
 			children = (
 				98B5827340476D019D9DA087 /* App.swift */,
+				E87AC875A90F4238B4AF2271 /* Assets.xcassets */,
 				5CE7E0A12F4B4C1D9A0E7B02 /* SceneDelegate.swift */,
 				DB240217EDF1C37127289E95 /* Browser.swift */,
 				71D57F6D23C077E8B1E8641E /* Design.swift */,
@@ -104,6 +107,7 @@
 			buildPhases = (
 				772B258E4A650403F5D611C6 /* Sources */,
 				81EFE9412A119C2EF1251994 /* Frameworks */,
+				83DADAB7029744E893E935F1 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -156,6 +160,17 @@
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		83DADAB7029744E893E935F1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CC076EDCE4AB4989A602A31D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		772B258E4A650403F5D611C6 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -186,6 +201,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = MEWHFZ92DY;
 				GENERATE_INFOPLIST_FILE = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -327,6 +343,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = MEWHFZ92DY;
 				GENERATE_INFOPLIST_FILE = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				INFOPLIST_FILE = Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

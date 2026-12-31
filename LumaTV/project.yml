@@ -21,6 +21,7 @@ targets:
         product: MelismaBackground
     settings:
       base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         PRODUCT_BUNDLE_IDENTIFIER: home.luma.tvplayer
         SWIFT_VERSION: "5.0"
         GENERATE_INFOPLIST_FILE: NO
